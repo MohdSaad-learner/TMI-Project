@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#5B4FE9">
+<title>Contact Us — Tameer-e-Millat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+
+<div class="announce">
+      <div class="container">
+        <a href="admissions.html">Admission is Open, Grab your seat now &nbsp;&rarr;</a>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="nav-wrap">
+        <a href="index.html" class="logo"><span class="mark"></span>Tameer-e-Millat</a>
+        <div class="nav-spacer"></div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primaryNav">
+          <a href="index.html" data-key="home">Home</a>
+          <a href="about.html" data-key="about">About Us</a>
+          <a href="academics.html" data-key="academics">Academics</a>
+          <a href="admissions.html" data-key="admissions">Admissions</a>
+          <a href="student-life.html" data-key="student-life">Student Life</a>
+          <a href="contact.html" data-key="contact" class="cta active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+<main>
+  <section class="hero">
+    <div class="pattern-corner" aria-hidden="true"></div>
+    <div class="hero-inner" style="align-items:flex-start;">
+      <div>
+        <span class="eyebrow">Contact Us</span>
+        <h1>Feel Free To Connect With Us</h1>
+        <p style="margin-top:14px;color:var(--ink-soft);">📍 Millat Road, Dodhpur, Civil Lines, Aligarh – 202002</p>
+      </div>
+      <div>
+        <p class="lead">We value open communication and are eager to assist you with any inquiries. Feel free to reach out to us through any of the following contact methods.</p>
+        <div class="contact-methods">
+          <div class="card">✉️&nbsp; t.millatschool@gmail.com</div>
+          <div class="card">🕐&nbsp; Office Hours – 7am to 4pm</div>
+          <div class="card">📍&nbsp; Millat Road, Dodhpur, Civil Lines, Aligarh – 202002</div>
+          <div class="card">📞&nbsp; +91 8279608826 / +91 9219938866</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section class="section">
+    <div class="container" style="max-width:900px;">
+      <div class="section-head">
+        <span class="eyebrow">Contact Form</span>
+        <h2>Student Information</h2>
+        <p>If you have specific questions or wish to request more information about Tameer-e-Millat, please complete the contact form below. Kindly provide the following details to help us better understand your needs.</p>
+      </div>
+
+      <div class="form-card">
+        <div class="social-row">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="parentName">Parent Name</label>
+              <input type="text" id="parentName" name="parentName" placeholder="Enter Parent Name" data-required>
+              <span class="err-msg">Please enter the parent's name.</span>
+            </div>
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Enter Email Address" data-required>
+              <span class="err-msg">Please enter a valid email address.</span>
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="Enter Phone Number" data-required>
+              <span class="err-msg">Please enter a valid phone number.</span>
+            </div>
+            <div class="field">
+              <label for="studentName">Student Name</label>
+              <input type="text" id="studentName" name="studentName" placeholder="Enter Student Name" data-required>
+              <span class="err-msg">Please enter the student's name.</span>
+            </div>
+            <div class="field">
+              <label for="studentAge">Student Age</label>
+              <input type="number" min="1" max="20" id="studentAge" name="studentAge" placeholder="Enter Student Age" data-required>
+              <span class="err-msg">Please enter the student's age.</span>
+            </div>
+            <div class="field">
+              <label for="program">Program of Interest</label>
+              <select id="program" name="program" data-required>
+                <option value="">Select Program</option>
+                <option>LKG – UKG</option>
+                <option>I – II</option>
+                <option>Std. III to V</option>
+                <option>VI &amp; VIII</option>
+                <option>IX &amp; X</option>
+                <option>XI &amp; XII</option>
+              </select>
+              <span class="err-msg">Please select a program.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-bottom:22px;">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Enter your Message" data-required></textarea>
+            <span class="err-msg">Please enter a message.</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Submit</button>
+          <div class="form-status" id="formStatus" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom:14px;"><span class="mark"></span>Tameer-e-Millat</a>
+          <p>We believe in nurturing every child's mind, character, and faith to help them flourish in this world and the Hereafter.</p>
+          <ul class="footer-contact">
+            <li>&#9993;&#65039; t.millatschool@gmail.com</li>
+            <li>&#128222; +91 8279608826 / +91 9219938866</li>
+            <li>&#128205; Millat Road, Dodhpur, Civil Lines, Aligarh &ndash; 202002</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Home</h4>
+          <ul>
+            <li><a href="index.html">Features</a></li>
+            <li><a href="index.html#testimonials">Our Testimonials</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="about.html#mission">Our Mission</a></li>
+            <li><a href="about.html#mission">Our Vision</a></li>
+            <li><a href="about.html#awards">Awards &amp; Recognitions</a></li>
+            <li><a href="about.html#history">History</a></li>
+            <li><a href="about.html#staff">Teachers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Academics</h4>
+          <ul>
+            <li><a href="academics.html#features">Special Features</a></li>
+            <li><a href="academics.html#gallery">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="contact.html">Information</a></li>
+            <li><a href="contact.html">Map &amp; Direction</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="legal">
+          <a href="#">Terms of Service</a><span>|</span>
+          <a href="#">Privacy Policy</a><span>|</span>
+          <a href="#">Cookie Policy</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">&#120143;</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <p class="copyright">Copyright &copy; [1985] Tameer-e-Millat. All rights reserved.</p>
+    </footer>
+
+<script src="layout.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
